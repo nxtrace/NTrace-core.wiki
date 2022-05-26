@@ -1,5 +1,9 @@
 这里罗列了一些可能遇到的常见问题。
 
+0. **`sudo: command not found` 错误**
+
+    参见[sudo: command not found 的解决方法](https://blog.csdn.net/hello_1995/article/details/109222650)
+
 1. **`curl: command not found` 错误**
 
     对于`CentOS7`，使用`yum install curl -y`
