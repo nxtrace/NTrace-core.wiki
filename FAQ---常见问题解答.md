@@ -21,3 +21,16 @@
 3. **为什么我的路由跟踪等了很久，也没有出现结果**
 
    请检查目前的IP地理位置提供者，如果为 `LeoMoeAPI`，新建 `issue` 等待处理就好。
+
+4. **`xxxxxxx :cannot execute binary file: Exec format error`**
+   
+   请检查你的系统版本，这大概率是你下载的release文件与你的系统版本不匹配。
+
+   通过`uanme -a`可以帮你查看你自己的系统版本。
+
+5. **`bash: XXXXX nexttrace: Permission denied`**
+
+   - 请检查是否已赋予`nexttrace`可执行权限。
+
+   - 请在命令前加`sudo`或切换到root用户执行。
+
