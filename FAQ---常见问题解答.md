@@ -2,7 +2,7 @@
 
 1. **`sudo: command not found` 错误**
 
-    参见[sudo: command not found 的解决方法](https://blog.csdn.net/hello_1995/article/details/109222650)
+    参见 [sudo: command not found 的解决方法](https://blog.csdn.net/hello_1995/article/details/109222650)
 
 2. **`curl: command not found` 错误**
 
@@ -16,10 +16,11 @@
 
 3. **为什么我的路由跟踪时，只有IP，没有地理位置信息**
 
-   请检查你是否输入了正确的地理位置API参数，<br>
-   其中 `ipinfo` 需要 `Token`，如有需要可以 `pull` 一份自行添加并编译 <br>
-   `IP.SB`是IP.SB维护的免费服务，滥用较为严重，经常出现无法查询的问题，这属于正常现象，出现问题时更换API即可
+   请检查你是否输入了正确的地理位置API参数，
 
+   其中 `ipinfo` 需要 `Token`，如有需要可以 `pull` 一份自行添加并编译
+
+   `IP.SB`是IP.SB维护的免费服务，滥用较为严重，经常出现无法查询的问题，这属于正常现象，出现问题时更换API即可
 
 4. **为什么我的路由跟踪等了很久，也没有出现结果**
 
