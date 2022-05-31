@@ -2,7 +2,10 @@
 
 1. **`sudo: command not found` 错误**
 
-    参见 [sudo: command not found 的解决方法](https://blog.csdn.net/hello_1995/article/details/109222650)
+    以下两种方法任选其一即可：
+
+    - 切换到root用户执行
+    - 自行安装`sudo`参见 [sudo: command not found 的解决方法](https://blog.csdn.net/hello_1995/article/details/109222650)
 
 2. **`curl: command not found` 错误**
 
