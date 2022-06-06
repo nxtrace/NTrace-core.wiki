@@ -7,31 +7,25 @@
 
 2. **`curl: command not found` 错误**
 
-    对于`CentOS7`，使用`yum install curl -y`
-
-    对于`CentOS8 / AlamaLinux`，使用`dnf install curl -y`
-
-    对于`Debian / Ubuntu`，使用`apt update && apt install curl -y`
-    
-    如果你不知道用了什么发行版，可以一个个命令试过去，直到不提醒 `command not found`
+    - 对于`CentOS7`，使用`yum install curl -y`
+    - 对于`CentOS8 / AlamaLinux`，使用`dnf install curl -y`
+    - 对于`Debian / Ubuntu`，使用`apt update && apt install curl -y`
+    - 如果你不知道用了什么发行版，可以一个个命令试过去，直到不提醒 `command not found`
 
 3. **为什么我的路由跟踪时，只有IP，没有地理位置信息**
 
-   请检查你是否输入了正确的地理位置API参数
-
-   其中 `ipinfo` 需要 `Token`，如有需要可以使用 `nexttrace -c`自行配置
-
-   `IP.SB`是烧饼维护的免费服务，滥用较为严重，经常出现无法查询的问题，这属于正常现象，出现问题时更换API即可
+   - 请检查你是否输入了正确的地理位置API参数
+   - 其中 `ipinfo` 需要 `Token`，如有需要可以使用 `nexttrace -c`自行配置
+   - `IP.SB`是烧饼维护的免费服务，滥用较为严重，经常出现无法查询的问题，这属于正常现象，出现问题时更换API即可
 
 4. **为什么我的路由跟踪等了很久，也没有出现结果**
 
-   请检查目前的IP地理位置提供者，如果为 `LeoMoeAPI`，新建 `issue` 并说明当前网络环境，我们会来处理。至于其他提供商，请前往他们的服务支持处理。
+   - 请检查目前的IP地理位置提供者，如果为 `LeoMoeAPI`，新建 `issue` 并说明当前网络环境，我们会来处理。至于其他提供商，请前往他们的服务支持处理。
 
 5. **`xxxxxxx :cannot execute binary file: Exec format error`**
    
-   请检查你的系统版本，这大概率是你下载的release文件与你的系统版本不匹配。
-
-   通过`uname -a`可以帮你判断目前你使用的系统版本。
+   - 请检查你的系统版本，这大概率是你下载的release文件与你的系统版本不匹配。
+   - 通过`uname -a`可以帮你判断目前你使用的系统版本。
 
 6. **`bash: XXXXX nexttrace: Permission denied`**
 
