@@ -31,7 +31,7 @@
    
    请检查你的系统版本，这大概率是你下载的release文件与你的系统版本不匹配。
 
-   通过`uname -a`可以帮你查看你自己的系统版本。
+   通过`uname -a`可以帮你判断目前你使用的系统版本。
 
 6. **`bash: XXXXX nexttrace: Permission denied`**
 
