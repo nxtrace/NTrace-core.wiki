@@ -32,4 +32,6 @@
    - 请检查是否已赋予`nexttrace`可执行权限。
 
    - 请在命令前加`sudo`或切换到root用户执行。
+7. **对于windows用户，如果路由仅显示最后一跳**
 
+   - 请检查防火墙是否放行`nexttrace`ICMP消息。具体可查看[issue #52](https://github.com/sjlleo/nexttrace/issues/52)
