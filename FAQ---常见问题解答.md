@@ -5,12 +5,12 @@
     NextTrace 需要 root 权限才可以运行，若您不想赋予权限或每次都在命令前加 sudo，也可以这样
     - Linux
         ```bash
-        sudo setcap cap_net_raw,cap_net_admin+eip ${NextTrace_Path}/nexttrace
+        sudo setcap cap_net_raw,cap_net_admin+eip ${nexttrace_path}/nexttrace
         ```
     - macOS
         ```shell
-        sudo chown root:admin ${NextTrace_Path}/nexttrace
-        sudo chmod +sx ${NextTrace_Path}/nexttrace
+        sudo chown root:admin ${nexttrace_path}/nexttrace
+        sudo chmod +sx ${nexttrace_path}/nexttrace
         ```
         如果您是HomeBrew安装，路径大概是 /opt/homebrew/bin/nexttrace
 
