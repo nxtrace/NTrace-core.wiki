@@ -5,14 +5,14 @@
     NextTrace 需要 root 权限才可以运行，若您不想赋予权限或每次都在命令前加 sudo，也可以这样
     - Linux
         ```bash
-        sudo setcap cap_net_raw,cap_net_admin+eip /path/to/nexttrace
+        sudo setcap cap_net_raw,cap_net_admin+eip ${NextTrace_Path}/nexttrace
         ```
     - macOS
         ```shell
-        sudo chown root:admin /path/to/nexttrace
-        sudo chmod +sx /path/to/nexttrace
+        sudo chown root:admin ${NextTrace_Path}/nexttrace
+        sudo chmod +sx ${NextTrace_Path}/nexttrace
         ```
-        如果您是HomeBrew安装，路径大概是/opt/homebrew/bin/nexttrace
+        如果您是HomeBrew安装，路径大概是 /opt/homebrew/bin/nexttrace
 
 1. **`sudo: command not found` 错误**
 
