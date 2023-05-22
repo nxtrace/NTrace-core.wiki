@@ -1,6 +1,6 @@
 ## 这里罗列了一些可能遇到的常见问题。
 
-1. **Operation Permission Denied**
+1. **socket: operation not permitted** socket 无权限监听问题
 
     NextTrace 需要 root 权限才可以运行，若您不想赋予权限或每次都在命令前加 sudo，也可以这样
     - Linux
