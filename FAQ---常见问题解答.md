@@ -49,3 +49,7 @@
 7. **对于windows用户，如果路由仅显示最后一跳**
 
    - 请检查防火墙是否放行`nexttrace`ICMP消息。具体可查看[issue #52](https://github.com/sjlleo/nexttrace/issues/52)
+
+
+没找到nexttrace或无法识别nexttrace等类似错误
+请参阅[issue #115](https://github.com/sjlleo/nexttrace/issues/115)
