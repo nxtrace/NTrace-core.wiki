@@ -52,3 +52,8 @@
 8. **对于windows用户，无法找到Nexttrace、无法将Nexttrace识别等类似错误**
 
    - 请参阅[issue #115](https://github.com/sjlleo/nexttrace/issues/115)
+
+8. **对于Android Termux用户，`DNS resolution failed`等类似错误**
+   - 在[stackoverflow的这个问题](https://stackoverflow.com/questions/38959067/dns-lookup-issue-when-running-my-go-app-in-termux)下提供了这样的解决方案：
+     > 只需创建/etc/resolv.conf并附加nameserver 8.8.8.8，然后这个问题就会得到解决。
+
