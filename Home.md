@@ -61,7 +61,7 @@
 
    - 目前本项目官方API在中国大陆部分地区遇到了阻断，您可尝试更换您的网络，调整到无干扰的地区使用。
   
-   - 对于v1.1.7-2以及之后的版本新增了对SOCKS5/HTTP代理的支持(配置NEXTTRACE_PROXY环境变量即可)，由于主仓库目前处于refactor中，咱不接受任何新功能的添加，您可以在我的FORK仓库内[下载release](https://github.com/tsosunchia/nexttrace-core/releases)。
+   - 对于v1.1.7-2以及之后的版本新增了对SOCKS5/HTTP代理的支持(配置NEXTTRACE_PROXY环境变量即可)，由于主仓库目前处于refactor中，暂不接受任何新功能的添加，您可以在我的FORK仓库内[下载release](https://github.com/tsosunchia/nexttrace-core/releases)。
 
    - 或者您可参看此[此issue](https://github.com/sjlleo/nexttrace-core/issues/131#issuecomment-1578311894)并自行搭建我们官方API的反向代理。
 
