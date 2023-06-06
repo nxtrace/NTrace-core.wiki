@@ -57,3 +57,8 @@
    - 在[stackoverflow的这个问题](https://stackoverflow.com/questions/38959067/dns-lookup-issue-when-running-my-go-app-in-termux)下提供了这样的解决方案：
      > 只需创建/etc/resolv.conf并附加nameserver 8.8.8.8，然后这个问题就会得到解决。
 
+9. **`websocket: bad handshake`等类似错误**
+
+   - 目前本项目官方API在中国大陆部分地区遇到了阻断，您可尝试更换您的网络，调整到无干扰的地区使用。
+
+   - 或者您可参看此[此issue](https://github.com/sjlleo/nexttrace-core/issues/131#issuecomment-1578311894)并自行搭建我们官方API的反向代理。
