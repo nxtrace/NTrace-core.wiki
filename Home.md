@@ -61,7 +61,7 @@
 
    - 目前本项目官方API在中国大陆部分地区遇到了阻断，您可尝试更换您的网络，调整到无干扰的地区使用。
   
-   - 对于v1.1.7-2以及之后的版本新增了对SOCKS5/HTTP代理的支持(配置NEXTTRACE_PROXY环境变量即可)，由于主仓库目前处于refactor中，暂不接受任何新功能的添加，您可以在我的FORK仓库内[下载release](https://github.com/nxtrace/Ntrace-V1/releases)。
+   - 对于v1.1.7-2以及之后的版本新增了对SOCKS5/HTTP代理的支持(配置NEXTTRACE_PROXY环境变量即可)，请注意，v1.1.7 不是稳定版本，如使用风险自负，[下载release](https://github.com/nxtrace/Ntrace-V1/releases)。
        ```bash
        #socks5
        export NEXTTRACE_PROXY=socks5://127.0.0.1:10808
