@@ -48,10 +48,10 @@
    - 请在命令前加`sudo`或切换到root用户执行。
 7. **对于windows用户，如果路由仅显示最后一跳**
 
-   - 请检查防火墙是否放行`nexttrace`ICMP消息。具体可查看[issue #52](https://github.com/sjlleo/nexttrace/issues/52)
+   - 请检查防火墙是否放行`nexttrace`ICMP消息。具体可查看[issue #52](https://github.com/nxtrace/NTrace-core/issues/52)
 8. **对于windows用户，无法找到Nexttrace、无法将Nexttrace识别等类似错误**
 
-   - 请参阅[issue #115](https://github.com/sjlleo/nexttrace/issues/115)
+   - 请参阅[issue #115](https://github.com/nxtrace/NTrace-core/issues/115)
 
 8. **对于Android Termux用户，`DNS resolution failed`等类似错误**
    - 在[stackoverflow的这个问题](https://stackoverflow.com/questions/38959067/dns-lookup-issue-when-running-my-go-app-in-termux)下提供了这样的解决方案：
@@ -61,7 +61,7 @@
 
    - 目前本项目官方API在中国大陆部分地区遇到了阻断，您可尝试更换您的网络，调整到无干扰的地区使用。
   
-   - 对于v1.1.7-2以及之后的版本新增了对SOCKS5/HTTP代理的支持(配置NEXTTRACE_PROXY环境变量即可)，请注意，v1.1.7 不是稳定版本，如使用风险自负，[下载release](https://github.com/nxtrace/Ntrace-V1/releases)。
+   - 对于v1.1.7-2以及之后的版本新增了对SOCKS5/HTTP代理的支持(配置NEXTTRACE_PROXY环境变量即可)
        ```bash
        #socks5
        export NEXTTRACE_PROXY=socks5://127.0.0.1:10808
@@ -71,7 +71,7 @@
        export NEXTTRACE_PROXY=socks5://username:password@127.0.0.1:10808
        ```
 
-   - 或者您可参看此[此issue](https://github.com/sjlleo/nexttrace-core/issues/131#issuecomment-1578311894)并自行搭建我们官方API的反向代理。
+   - 或者您可参看此[此issue](https://github.com/nxtrace/NTrace-core/issues/131#issuecomment-1578311894)并自行搭建我们官方API的反向代理。
 
    - 若您没有能力自建反向代理，可使用本项目在此时期的临时接口，在运行nexttrace前输入下面这条命令(或保存到~/.bashrc中，这样就不用每次新开终端时重新输入一遍)：
        ```bash
