@@ -54,8 +54,10 @@
    - 请参阅[issue #115](https://github.com/nxtrace/NTrace-core/issues/115)
 
 8. **对于Android Termux用户，`DNS resolution failed`等类似错误**
-   - 在[stackoverflow的这个问题](https://stackoverflow.com/questions/38959067/dns-lookup-issue-when-running-my-go-app-in-termux)下提供了这样的解决方案：
-     > 只需创建/etc/resolv.conf并附加nameserver 8.8.8.8，然后这个问题就会得到解决。
+
+     > Android Termux 下使用 NextTrace 如遇到DNS解析问题（Golang程序都会遇到/etc/resolv.conf问题）  
+可以通过输入该模块修复：  
+https://github.com/weigui404/resolv.conf
 
 9. **`websocket: bad handshake`等类似错误**
 
