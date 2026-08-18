@@ -48,7 +48,7 @@
    - 请在命令前加`sudo`或切换到root用户执行。
 7. **对于windows用户，如果路由仅显示最后一跳**
 
-   - 请检查防火墙是否放行`nexttrace`ICMP消息。具体可查看[issue #52](https://github.com/nxtrace/NTrace-core/issues/52)
+   - https://github.com/nxtrace/NTrace-core/blob/main/README_zh_CN.md#windows-%E7%94%A8%E6%88%B7%E5%BF%85%E9%A1%BB%E5%AE%8C%E6%88%90%E7%9A%84%E9%85%8D%E7%BD%AE%E6%AD%A5%E9%AA%A4
 8. **对于windows用户，无法找到Nexttrace、无法将Nexttrace识别等类似错误**
 
    - 请参阅[issue #115](https://github.com/nxtrace/NTrace-core/issues/115)
